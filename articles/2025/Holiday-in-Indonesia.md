@@ -37,7 +37,7 @@
 - Montana Oceanside Mandalika 两晚无早 487.42 RMB
 - Aston Inn 一晚无早 196.8 RMB
 - The Sira 一晚双早 积分兑换
-- Rinjani Trekking 3D2N 套餐（Husni Rinjani Trekking Agency, +62 819-0765-6120, [来自 B 站视频](https://www.bilibili.com/video/BV18tKNzcEKd)）2000k * 2 + Tips 500k = 4500k IDR（现金）
+- Rinjani Trekking 3D2N 套餐（Husni Rinjani Trekking Agency, +62 819-0765-6120, [来自 B 站视频](https://www.bilibili.com/video/BV18tKNzcEKd)）2000k * 2 + 健康证 20k * 2 + 租登山仗 50k * 2 + Tips 500k = 4640k IDR（现金）
 - Coral Beach 2 Bungalow 两晚双早 640k * 2 = 1280k IDR（现金）
 - Gili Trawangan -> Lombok Bangsal 错过 Check-in 额外搭乘的快艇 150k * 2 = 300k IDR（现金）
 - Gili Trawangan -> Bali PadangBai 快渡+支付宝手续费 233.15 RMB
